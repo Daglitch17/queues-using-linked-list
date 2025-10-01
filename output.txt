@@ -1,0 +1,36 @@
+=== Queue using Linked List ADT ===
+
+Menu:
+1. Enqueue
+2. Dequeue
+3. Front element
+4. Display queue
+5. Check if empty
+6. Exit
+Enter your choice: 1
+Enter value to enqueue: 10
+Enqueued: 10
+
+Enter your choice: 1
+Enter value to enqueue: 20
+Enqueued: 20
+
+Enter your choice: 1
+Enter value to enqueue: 30
+Enqueued: 30
+
+Enter your choice: 4
+Queue elements: 10 20 30
+
+Enter your choice: 3
+Front element: 10
+
+Enter your choice: 2
+Dequeued: 10
+Dequeued value: 10
+
+Enter your choice: 4
+Queue elements: 20 30
+
+Enter your choice: 6
+Exiting program...
